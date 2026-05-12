@@ -4,7 +4,7 @@
 ![Status](https://img.shields.io/badge/Status-Live-brightgreen)
 
 ## 🚀 Live Demo
-👉 [Try the app here](https://akilahnaf18-churn-web-app.streamlit.app/)
+<a href="https://akilahnaf18-churn-web-app.streamlit.app/" target="_blank">👉 Try the app here</a>
 
 ---
 
@@ -88,7 +88,7 @@ Telco Customer Churn dataset (7,043 customers, 30 features).
 | Churn Recall | 80% |
 | CV Mean AUC | 0.846 |
 
-Full model development notebook → [Customer Churn Prediction](https://github.com/AkilAhnaf18/Customer_Churn_Project)
+Full model development notebook → <a href="https://github.com/AkilAhnaf18/Customer_Churn_Project" target="_blank">Customer Churn Prediction</a>
 
 ---
 
